@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>روایت پروازهای من</title>
+<meta name="claude:search" content="A bilingual Persian and English personal paragliding site with a language switch. Sections: home, flight videos, photo gallery, experiences, flight locations with a flight log (date, place, airtime, altitude, distance, notes), and courses, licences and certificates. The owner adds and edits everything on the page. White travel-site look with a slideshow of flight scenes and orange handwritten taglines. Also: pilot portfolio, paraglider logbook.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playpen+Sans+Arabic:wght@600&family=Rock+Salt&family=Rubik:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap">
+<script>
+/* Runs first: shows on the page itself when scripts are blocked or one fails */
+document.documentElement.className='js';
+window.addEventListener('error',function(e){
+  if(!e.message)return;
+  var n=document.getElementById('fault');if(!n)return;
+  n.textContent='Page error: '+e.message+' (line '+(e.lineno||'?')+')';n.hidden=false;
+});
+window.addEventListener('unhandledrejection',function(e){var n=document.getElementById('fault');if(n){n.textContent='Page error: '+((e.reason&&e.reason.message)||e.reason);n.hidden=false}});
+</script>
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#161616;--soft:#5f6368;--line:#dfe3e8;--tint:#f3f7fa;--card:#fff;--pink:#c41e00;--blue:#0b62c4;
+--fire:linear-gradient(90deg,#cf4f00,#dc0a00);--sea:linear-gradient(90deg,#1a74d8,#0062dd);--r:7px;--f:Rubik,"Segoe UI",sans-serif;--hand:"Rock Salt","Segoe Print",cursive}
+:root:lang(fa){--f:Vazirmatn,Rubik,Tahoma,sans-serif;--hand:"Playpen Sans Arabic",Vazirmatn,Tahoma,cursive}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--f);overflow-x:clip}:lang(fa) body{line-height:1.85}
+h1,h2,h3{font-weight:700;line-height:1.12;margin:0;text-wrap:balance}:lang(fa) :is(h1,h2,h3){line-height:1.45}
+h2{font-size:clamp(29px,3.6vw,42px)}h3{font-size:20px;font-weight:600}
+p{margin:0;max-width:70ch}ul,ol{list-style:none;margin:0;padding:0}img,video{max-width:100%;display:block}a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #0062dd;outline-offset:3px}
+.band{padding:clamp(48px,5.5vw,84px) max(4vw,16px)}.in{max-width:1240px;margin:auto}.tint{background:var(--tint)}
+.tag{font:400 20px/1.7 var(--hand);color:#c24a00;margin:0 auto 4px;max-width:none}:lang(fa) .tag{font-size:21px;font-weight:600}
+.head{text-align:center;margin-bottom:clamp(28px,3.5vw,44px)}.head h2{margin-bottom:12px}.head p:not(.tag){color:var(--soft);margin-inline:auto}.head .add{margin-top:22px}
+.soft{color:var(--soft);font-size:15px}
+.text{white-space:pre-line;overflow-wrap:anywhere}
+.head .sample{font-size:14px;margin-top:14px;max-width:none}
+button,.btn{font:500 15px/1.3 var(--f);min-height:44px;padding:9px 18px;border-radius:var(--r);border:1px solid #c5cbd2;background:#fff;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:hover,.btn:hover{border-color:var(--ink)}button:disabled{opacity:.55;cursor:default}
+.go{background:var(--fire);border:0;color:#fff;font-weight:600;min-height:54px;padding:12px 38px;box-shadow:0 8px 20px #e0200047}.go:hover,.up:hover{filter:brightness(1.08)}
+:lang(en) .go,:lang(en) .up,:lang(en) nav a{text-transform:uppercase;letter-spacing:.03em}:lang(en) .go{font-size:14px}
+.edit{font-size:14px;padding:6px 16px;margin-top:12px}
+
+header{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 1px 0 var(--line);display:flex;align-items:center;gap:10px 24px;padding:14px max(1.6vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:19px;padding-inline-end:24px;border-inline-end:1px solid var(--line);min-height:62px}.logo svg{width:62px;display:block}
+nav{display:flex;gap:4px 24px;flex:1;overflow-x:auto;scrollbar-width:none}nav a{flex:none;font-size:13px;font-weight:500;text-decoration:none;padding:12px 0}:lang(fa) nav a{font-size:15px}nav a:hover{color:#0062dd}
+.lang,#lang2{touch-action:manipulation}.lang svg{pointer-events:none}.lang{flex:none;width:46px;height:46px;padding:0;border-radius:50%}.lang svg{width:26px;display:block}.lang:hover{color:#0062dd;border-color:#0062dd}
+.up{background:var(--sea);border:0;color:#fff;font-weight:600;font-size:13px;box-shadow:0 8px 20px #0062dd47;flex:none;flex-direction:column;padding:9px 18px}.up svg{display:block;width:30px;margin-bottom:2px}
+
+.pano{position:relative;margin:0 8px;border-radius:var(--r);overflow:hidden;background:#79bfe0;height:clamp(430px,42vw,600px)}
+.pano>svg,.z>svg,.z>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pano::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#06232cd9)}
+.copy{position:absolute;inset:auto 16px 58px;z-index:2;color:#fff;text-align:center;text-shadow:0 2px 14px #0008}
+.pano .tag{color:#fff}h1{font-size:clamp(40px,6.2vw,76px)}:lang(en) h1{line-height:1}:lang(fa) h1{line-height:1.3;font-size:clamp(38px,5.6vw,68px)}#tagline{margin:10px auto 0;font-size:18px;line-height:1.6}
+#wing{inset:auto;right:7%;top:5%;width:min(40%,520px);height:auto;overflow:visible}[dir=rtl] #wing{right:auto;left:7%}
+#slides,.slide,.z{position:absolute;inset:0}.slide{visibility:hidden}.slide.was{visibility:visible}.slide.on{visibility:visible;z-index:1}#hero::after{z-index:1}
+.dots{position:absolute;inset:auto 0 8px;z-index:2;display:flex;justify-content:center;align-items:center}.dots button{width:32px;min-height:44px;padding:0;border:0;background:none;color:#fff}.dots i{width:10px;height:10px;border:1.5px solid #fff;border-radius:9px}.dots [aria-current=true] i{background:#fff;width:24px}.dots svg{width:18px}.dots :focus-visible{outline-color:#fff;outline-offset:-4px}
+.slide canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none}.slide.on{animation:come .8s ease-out}.on canvas{animation:sharpen 2.2s ease-in-out}@keyframes come{from{opacity:0}}@keyframes sharpen{from,35%{opacity:1}to{opacity:0}}
+@media(prefers-reduced-motion:no-preference){.on .z,.was .z{animation:zoom 9s linear both}@keyframes zoom{from{transform:scale(1.02)}to{transform:scale(1.1)}}}
+@media(prefers-reduced-motion:no-preference){#wing{animation:sway 9s ease-in-out infinite alternate}@keyframes sway{from{transform:translate(-8px,6px) rotate(-1.6deg)}to{transform:translate(8px,-8px) rotate(1.6deg)}}}
+.view{height:clamp(260px,26vw,440px)}.view::after{display:none}
+
+.me{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}.me.solo{grid-template-columns:minmax(0,1fr);text-align:center}.me.solo p{margin-inline:auto}
+.me img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r)}.me .text{margin-top:14px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px}
+.grid .text,.tales .text,.certs .text{color:var(--soft)}
+.vid video,.vid .poster{width:100%;aspect-ratio:16/9;object-fit:contain;background:#12303a;border-radius:var(--r);margin-bottom:16px;overflow:hidden}
+.poster{display:block;position:relative}.poster svg{width:100%;height:100%;display:block}
+.poster::after{content:"";position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/42px no-repeat,var(--fire);box-shadow:0 6px 18px #0005}
+
+.filter{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:24px}.filter [aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,220px);grid-auto-flow:dense;gap:12px}
+.pics li{position:relative}.pics li:nth-child(6n+1){grid-column:span 2;grid-row:span 2}.pics li:nth-child(6n+4){grid-column:span 2}.pics>.soft,.tales>.soft,.grid>.soft{grid-column:1/-1!important;text-align:center;border:0}
+.pics .open{width:100%;height:100%;padding:0;border:0;border-radius:var(--r);overflow:hidden;display:block;position:relative}
+.pics :is(img,svg){width:100%;height:100%;object-fit:cover;display:block}
+.pics span{position:absolute;inset:auto 0 0;padding:34px 16px 10px;background:linear-gradient(transparent,#06232ce0);color:#fff;text-align:start;font-size:15px}
+.pics .edit{position:absolute;top:8px;inset-inline-end:8px;margin:0}
+
+.tales{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.tales li:not(.soft){background:#fff;border-radius:var(--r);padding:clamp(20px,2.6vw,34px);box-shadow:0 6px 34px #10303a14}.tales h3{font-size:24px;margin:2px 0 8px}.tales img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);margin-bottom:16px}
+
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;text-align:center;color:var(--soft);margin-bottom:clamp(40px,5vw,64px)}.nums b{display:block;color:var(--ink);font-size:clamp(30px,3.8vw,46px);line-height:1.3}
+.sub{text-align:center;margin-bottom:20px;font-size:24px}
+.chart{display:flex;gap:12px;height:330px;margin-bottom:clamp(40px,5vw,64px);overflow-x:auto;padding-top:62px}
+.chart li{flex:1 0 116px;display:flex;flex-direction:column;text-align:center;font-size:15px;line-height:1.5}
+.chart div{flex:1;position:relative;border-bottom:1px solid #8b9299}.chart i{position:absolute;inset:auto 0 0;background:var(--blue);border-radius:var(--r) var(--r) 0 0}.chart .top i{background:linear-gradient(#d95600,#dc0a00)}
+.chart svg{position:absolute;width:54px;left:calc(50% - 27px);margin-bottom:4px}.chart b{position:absolute;inset-inline:0;font-weight:600}
+.chart span{min-height:3.4em;padding:8px 4px 0;overflow-wrap:anywhere}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:clamp(40px,5vw,64px)}
+.places li{background:var(--tint);padding:22px;border-radius:var(--r);text-align:center}.places p{color:var(--soft);margin:auto}
+table{width:100%;border-collapse:collapse}th{font-weight:500;color:var(--soft);font-size:14px}th,td{padding:16px 10px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}td:nth-child(2){font-weight:600}td:nth-child(6){white-space:pre-line;overflow-wrap:anywhere;max-width:340px;color:var(--soft)}td .edit{margin:0}
+
+.certs li:not(.soft){display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:6px 28px;padding:22px 0;border-top:1px solid var(--line);align-items:start}.certs>.soft{text-align:center}
+.certs b{font-size:28px;line-height:1.3}.certs .row{display:flex;flex-wrap:wrap;gap:8px}.certs .edit{margin:0}
+.noscript{background:#fff3d6;padding:14px max(4vw,16px);max-width:none;text-align:center;overflow-wrap:anywhere}.js .noscript{display:none}#fault{flex-basis:100%;color:#ffc9b8}
+footer{background:#222426;color:#e4e6e8;padding:32px max(4vw,16px);font-size:14px;text-align:center}footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:center}footer .in{align-items:center}footer button{background:none;color:#fff;border-color:#8b9299}footer :focus-visible{outline-color:#fff}
+
+dialog{border:0;padding:0;border-radius:var(--r);background:#fff;color:var(--ink);width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}dialog::backdrop{background:#06232ccc}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin-top:10px}.thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);margin-bottom:6px}.thumbs button{width:100%;font-size:14px}
+#dlg form{padding:clamp(18px,4vw,34px)}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;margin:18px 0}.wide{grid-column:1/-1}
+label{display:block;font-weight:500;font-size:15px}label :is(input,select,textarea){display:block;width:100%;min-height:46px;margin-top:5px;padding:9px 12px;font:16px/1.4 var(--f);color:var(--ink);background:#fff;border:1px solid #8b9299;border-radius:var(--r)}label small{font-weight:400;color:var(--soft);font-size:14px;display:block;line-height:1.6}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.err{color:var(--pink);font-weight:500}#del{margin-inline-start:auto;color:var(--pink)}
+#box{background:#12303a;color:#fff;width:min(1200px,calc(100vw - 24px))}#box img,#box svg{width:100%;max-height:calc(100dvh - 150px);object-fit:contain;display:block}#box .row{padding:14px 18px;justify-content:space-between}#box p{flex:1 1 200px}
+
+@media(max-width:1200px){html{scroll-padding-top:154px}header{flex-wrap:wrap}.logo{border:0;padding:0;margin-inline-end:auto}nav{order:3;flex-basis:100%}}
+@media(max-width:1000px){.places,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){html{scroll-padding-top:109px}header{padding-block:6px 2px;row-gap:0}.logo{min-height:48px}.up{display:none}.logo svg{width:50px}#wing{width:74%;right:13%;top:3%}[dir=rtl] #wing{left:13%}.pano:not(.view){height:500px}.tag{font-size:18px!important}
+.me,.tales,.places,.grid,.fields,.certs li:not(.soft){grid-template-columns:minmax(0,1fr)}.nums,.pics{grid-template-columns:repeat(2,minmax(0,1fr))}.pics{grid-auto-rows:42vw}
+.stack thead{display:none}.stack tr{display:grid;padding-block:14px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:8em minmax(0,1fr);max-width:none!important}.stack td::before{content:attr(data-l);color:var(--soft);font-weight:400}.stack td:empty{display:none}.stack td .edit{justify-self:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#home"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M3 24C7 4 57 4 61 24L55 21C48 12 16 12 9 21Z" fill="#e85d00"/><path d="M9 21L30 40M21 15L31 40M43 15L33 40M55 21L34 40" stroke="#161616" stroke-width="1.4"/><circle cx="32" cy="41" r="4.5" fill="#0062dd"/></svg><span data-fa="پاراگلایدر">Paragliding</span></a>
+<nav aria-label="Sections" data-fa-label="بخش‌ها"><a href="#home" data-fa="خانه">Home</a><a href="#videos" data-fa="ویدیوها">Videos</a><a href="#gallery" data-fa="گالری عکس">Photo Gallery</a><a href="#experiences" data-fa="تجربه‌های من">My Experiences</a><a href="#locations" data-fa="محل‌های پرواز">Flight Locations</a><a href="#certificates" data-fa="دوره‌ها و گواهینامه‌ها">Courses and Licences</a></nav>
+<button type="button" class="lang" id="lang" aria-label="تغییر زبان به فارسی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><ellipse cx="12" cy="12" rx="4.1" ry="9.2"/><path d="M2.8 12h18.4M4.2 7.2h15.6M4.2 16.8h15.6"/></svg></button>
+<a class="btn up" href="#locations"><svg viewBox="0 0 32 28" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h24v20H4ZM4 11h24M10 2v6M22 2v6M11 18l4 4l7-8"/></svg><span data-fa="دفترچهٔ پرواز">Flight log</span></a>
+</header>
+<p class="noscript">This viewer shows the page without its buttons, language switch and moving images. Open it in Chrome or Safari: <a href="https://claude.ai/artifact/AvFYoGYkZgCob2xYV8crTg">claude.ai/artifact/AvFYoGYkZgCob2xYV8crTg</a><br><span lang="fa" dir="rtl">این برنامه صفحه را بدون دکمه‌ها و تغییر زبان نشان می‌دهد. آن را در کروم یا سافاری باز کنید.</span></p>
+<main>
+<section id="home">
+<div class="pano" id="hero">
+<div id="slides"><div class="slide on"><div class="z">
+<svg id="scene" viewBox="0 0 1600 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#4ba6d8"/><stop offset="1" stop-color="#d5eef5"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#4fb9b6"/><stop offset="1" stop-color="#0f6f7c"/></linearGradient></defs>
+<path fill="url(#a)" d="M0 0H1600V400H0Z"/>
+<g fill="#fff" opacity=".8"><path d="M90 120q30-40 75-20q30-38 80-8q48-8 52 34H80q-14-2 10-6Z"/><path d="M640 78q26-30 62-14q30-28 66 0q36-2 38 26H630q-10-6 10-12Z"/></g>
+<path fill="#9db4c4" d="M0 270L90 190L150 222L250 110L310 168L372 128L470 236L560 178L640 250L760 160L840 226L960 132L1040 190L1120 120L1240 232L1330 170L1420 214L1520 150L1600 200V420H0Z"/>
+<path fill="#c9d7df" d="M250 110L310 168L292 192L262 168L236 200L200 172ZM960 132L1040 190L1010 206L972 178L944 206L912 166ZM1120 120L1190 185L1160 200L1126 170L1098 190L1080 150ZM372 128L420 182L392 190L366 168L340 178L330 154Z"/>
+<path fill="#5d8a78" d="M0 300C110 230 200 250 300 290C420 330 520 330 640 336V430H0ZM1600 262C1480 220 1380 250 1270 296C1160 330 1060 334 960 336V430H1600Z"/>
+<path fill="url(#b)" d="M0 352C300 326 1300 326 1600 352V560H0Z"/>
+<path fill="#fff" opacity=".22" d="M560 356h300v4H560ZM700 376h360v4H700ZM480 400h260v4H480ZM860 424h330v5H860ZM600 456h380v5H600Z"/>
+<path fill="#3f7458" d="M0 322C140 300 250 330 350 366C440 398 470 430 380 466C290 500 150 520 0 540Z"/>
+<path fill="#7fa85c" d="M60 420C160 392 280 392 372 412C420 424 400 446 340 458C230 478 120 470 60 460Z"/>
+<g fill="#f3e3cf"><path d="M130 420h20v14h-20zM166 410h22v16h-22zM206 418h18v14h-18zM238 408h22v16h-22zM276 416h18v14h-18zM150 442h20v14h-20zM190 438h22v15h-22zM230 440h18v14h-18zM312 420h18v13h-18z"/></g>
+<g fill="#c8542c"><path d="M127 420l13-9l13 9zM163 410l14-10l14 10zM203 418l12-9l12 9zM235 408l14-10l14 10zM273 416l12-9l12 9zM147 442l13-9l13 9zM187 438l14-10l14 10zM227 440l12-9l12 9zM309 420l12-8l12 8z"/></g>
+<path fill="#2c5a45" d="M1600 330C1440 318 1330 356 1230 400C1150 438 1200 480 1330 506C1430 526 1520 536 1600 540Z"/>
+<path fill="#1f4637" d="M0 500C200 486 330 520 520 560H0ZM1600 470C1420 470 1250 520 1130 560H1600Z"/>
+</svg>
+<svg id="wing" viewBox="0 0 600 470" role="img" aria-label="A paraglider with an orange and blue wing above a mountain lake" data-fa-label="پاراگلایدر بر فراز دریاچهٔ کوهستانی"></svg>
+</div></div></div>
+<div class="copy"><p class="tag" data-fa="دفتر خاطرات پرواز">Personal flight journal</p><h1 id="name">My Life in the Air</h1><p id="tagline"></p></div>
+<div class="dots" id="dots" role="group" aria-label="Top images" data-fa-label="تصویرهای بالای صفحه"></div>
+</div>
+<div class="band"><div class="in me solo" id="me"><div><h2 data-fa="دربارهٔ من">About Me</h2><p class="text" id="about" data-fa="مسیر من در پاراگلایدر با شیفتگی به آسمان و آزادیِ پرواز آغاز شد. آنچه با کنجکاوی شروع شد، خیلی زود به عشقی تبدیل شد که نگاهم به دنیا را تغییر داد.
+
+پاراگلایدر برای من خیلی بیشتر از یک ورزش است؛ ترکیبی بی‌نقص از ماجراجویی، مهارت، آزادی و پیوند با طبیعت. هر پرواز تجربه‌ای تازه است، هر برخاستن پر از هیجان است و هر فرود خاطره‌ای ماندگار برایم به جا می‌گذارد.
+
+این صفحه را ساختم تا تجربه‌های پرواز، ماجراجویی‌ها، سایت‌های پروازی محبوبم و لحظه‌های فراموش‌نشدنی این مسیر را با شما به اشتراک بگذارم.
+
+آسمان پایان راه نیست؛ جایی است که ماجراجویی آغاز می‌شود.
+
+ایمن پرواز کنید. آزاد پرواز کنید. از هر لحظه لذت ببرید.">My journey into paragliding began with a fascination for the sky and the freedom of flight. What started as a curiosity soon became a passion that changed the way I see the world.
+
+For me, paragliding is much more than a sport. It is the perfect combination of adventure, skill, freedom, and connection with nature. Every flight is a new experience, every takeoff brings excitement, and every landing leaves me with memories worth keeping.
+
+I created this space to share my flying experiences, adventures, favorite flying sites, and the unforgettable moments along the way.
+
+The sky is not the limit — it's where the adventure begins.
+
+Fly Safe. Fly Free. Enjoy Every Moment.</p></div></div></div>
+</section>
+<section class="band tint" id="videos"><div class="in"><div class="head"><div><p class="tag" data-fa="از آسمان">From the air</p><h2 data-fa="ویدیوها">Videos</h2><p data-fa="پروازها و تجربه‌های هوایی.">Flights and moments in the air.</p></div><button type="button" class="go add" data-add="videos" data-fa="افزودن ویدیو" hidden>Add Video</button><p class="sample" data-s="videos"></p></div><ul class="grid vid" id="L-videos"></ul></div></section>
+<section class="band" id="gallery"><div class="in"><div class="head"><div><p class="tag" data-fa="قاب‌های پرواز">Through my lens</p><h2 data-fa="گالری عکس">Photo Gallery</h2><p data-fa="پرواز، طبیعت و تجهیزات.">Flying, nature and equipment.</p></div><button type="button" class="go add" data-add="photos" data-fa="افزودن عکس" hidden>Add Photos</button><p class="sample" data-s="photos"></p></div><div class="filter" id="filter"></div><ul class="pics" id="L-photos"></ul></div></section>
+<section class="band tint" id="experiences"><div class="in"><div class="head"><div><p class="tag" data-fa="آنچه آموختم">Lessons and stories</p><h2 data-fa="تجربه‌های من">My Experiences</h2><p data-fa="تجربیات، خاطرات و آموخته‌ها.">Experiences, memories and what I have learned.</p></div><button type="button" class="go add" data-add="stories" data-fa="افزودن تجربه" hidden>Add Experience</button><p class="sample" data-s="stories"></p></div><ul class="tales" id="L-stories"></ul></div></section>
+<div class="pano view">
+<svg viewBox="0 0 1600 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Silhouette of a tandem pilot and passenger against bright clouds" data-fa-label="پرواز دونفره در میان ابرها">
+<defs><radialGradient id="s" cx=".56" cy=".3" r=".8"><stop stop-color="#fff"/><stop offset=".3" stop-color="#bfe0f4"/><stop offset="1" stop-color="#2f78bd"/></radialGradient></defs>
+<path fill="url(#s)" d="M0 0H1600V440H0Z"/>
+<g fill="#fff" opacity=".85"><path d="M-20 150q60-80 150-40q60-90 170-30q90-20 110 60q60 0 50 50H-20Z"/><path d="M1010 90q50-60 120-26q50-60 130-10q80-14 90 50H1000q-10-8 10-14Z"/><path d="M40 330q50-60 120-30q60-50 130 6q60 0 60 44H30Z" opacity=".7"/></g>
+<path fill="#5a7f98" d="M1600 160L1500 220L1430 190L1300 290L1210 262L1060 370L960 350L860 440H1600Z"/>
+<path fill="#1f3c4d" d="M1600 270L1480 320L1400 300L1260 384L1160 372L1070 440H1600Z"/>
+<g stroke="#122028" fill="none"><path d="M682 214L604 30M690 214L640 -10M604 30L560 -20M604 30L600 -20M880 196L1010 60M1010 60L1200 -20M1010 60L1120 -20M1010 60L1060 -20" stroke-width="4"/><path d="M682 214L604 30M880 196L1010 60" stroke-width="13" stroke-linecap="round"/></g>
+<g fill="#122028"><path d="M690 440C690 330 716 262 772 246C832 238 878 262 892 330L908 440Z"/><circle cx="786" cy="186" r="50"/><path d="M738 190h96v12q-40 12-96 2z" fill="#e85d00"/>
+<path d="M868 288C900 262 940 200 972 122" stroke="#122028" stroke-width="38" stroke-linecap="round" fill="none"/><path d="M724 292C690 250 664 200 640 128" stroke="#122028" stroke-width="36" stroke-linecap="round" fill="none"/></g>
+<g fill="#0b161c"><path d="M560 440C566 372 600 334 656 330C716 330 748 372 752 440Z"/><circle cx="660" cy="286" r="46"/><path d="M616 290h88v11q-38 11-88 2z" fill="#0b7be0"/><path d="M600 372C560 350 530 310 516 262" stroke="#0b161c" stroke-width="32" stroke-linecap="round" fill="none"/></g>
+</svg></div>
+<section class="band" id="locations"><div class="in"><div class="head"><div><p class="tag" data-fa="کجا پرواز کردم">Where I fly</p><h2 data-fa="محل‌های پرواز">Flight Locations</h2><p data-fa="جاهایی که پرواز کرده‌ام و ثبت هر پرواز.">Where I have flown, and the record of each flight.</p></div><button type="button" class="go add" data-add="flights" data-fa="ثبت پرواز" hidden>Log a Flight</button><p class="sample" data-s="flights"></p></div><div id="L-flights"></div></div></section>
+<section class="band tint" id="certificates"><div class="in"><div class="head"><div><p class="tag" data-fa="آموزش">Education</p><h2 data-fa="دوره‌ها، مجوزها و گواهینامه‌ها">Courses, Licences and Certificates</h2><p data-fa="آموزش‌ها و مدارک من، از جدید به قدیم.">My training and qualifications, newest first.</p></div><button type="button" class="go add" data-add="certs" data-fa="افزودن مدرک" hidden>Add Certificate</button><p class="sample" data-s="certs"></p></div><ol class="certs" id="L-certs"></ol></div></section>
+</main>
+<footer><div class="in"><span id="foot"></span><span>v10</span><button type="button" id="lang2" lang="fa">فارسی</button><a href="#home" data-fa="بازگشت به بالا">Back to top</a><p id="fault" hidden></p></div></footer>
+<dialog id="dlg" aria-labelledby="dh"><form id="form" novalidate><h3 id="dh"></h3><div class="fields" id="fields"></div><p id="msg" role="status"></p><div class="row" style="margin-top:14px"><button class="go" id="save" data-fa="ذخیره">Save</button><button type="button" id="close" data-fa="انصراف">Cancel</button><button type="button" id="del"></button></div></form></dialog>
+<dialog id="box" aria-label="Photo" data-fa-label="عکس"><div id="pic"></div><div class="row"><p id="cap"></p><button type="button" id="prev" data-fa="قبلی">Previous</button><button type="button" id="next" data-fa="بعدی">Next</button><button type="button" id="shut" data-fa="بستن">Close</button></div></dialog>
+<script>
+/* Language switch. It stands alone in plain script, so it works even where the rest of the page cannot run. */
+(function(){
+  var K='pg-language',root=document.documentElement,texts=[],labels=[],b1=document.getElementById('lang'),b2=document.getElementById('lang2'),saved=null;
+  document.querySelectorAll('[data-fa]').forEach(function(e){texts.push([e,e.textContent,e.getAttribute('data-fa')])});
+  document.querySelectorAll('[data-fa-label]').forEach(function(e){labels.push([e,e.getAttribute('aria-label'),e.getAttribute('data-fa-label')])});
+  var P=window.PG={L:'en',aboutEn:document.getElementById('about').textContent,set:function(l){
+    P.L=l=='fa'?'fa':'en';var i=P.L=='fa'?2:1,hint=P.L=='fa'?'Switch to English':'تغییر زبان به فارسی',other=P.L=='fa'?'en':'fa';
+    root.lang=P.L;root.dir=P.L=='fa'?'rtl':'ltr';
+    texts.forEach(function(x){x[0].textContent=x[i]});labels.forEach(function(x){x[0].setAttribute('aria-label',x[i])});
+    b1.title=hint;b1.setAttribute('aria-label',hint);b1.lang=b2.lang=other;b2.textContent=other=='fa'?'فارسی':'English';
+    if(P.on)P.on();
+  }};
+  b1.onclick=b2.onclick=function(){P.set(P.L=='fa'?'en':'fa');try{localStorage.setItem(K,P.L)}catch(e){}};
+  try{saved=localStorage.getItem(K)}catch(e){}
+  P.set(saved||'en');
+})();
+</script>
+<script type="module">
+const $=i=>document.getElementById(i),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+let L=PG.L;
+const t=(fa,en)=>L=='fa'?fa:en;
+const b=(r,k)=>r?.[k+'_'+L]||r?.[k+'_'+(L=='fa'?'en':'fa')]||'';
+const num=(n,o)=>Number(n).toLocaleString(L=='fa'?'fa-IR':'en-GB',o);
+const day=d=>/^\d{4}-\d\d-\d\d$/.test(d||'')?new Date(d+'T12:00').toLocaleDateString(L=='fa'?'fa-IR':'en-GB',{day:'numeric',month:'long',year:'numeric'}):'';
+const has=v=>v!==''&&v!=null&&!isNaN(v);
+const unit={m:()=>t(' متر',' m'),km:()=>t(' کیلومتر',' km')};
+const air=m=>{m=Math.round(m);const h=Math.floor(m/60),x=m%60;return [h&&num(h)+t(' ساعت',' h'),(x||!h)&&num(x)+t(' دقیقه',' min')].filter(Boolean).join(t(' و ',' '))};
+const src=f=>'/_blob/'+encodeURIComponent(f.id);
+
+/* ---- drawings ---- */
+const wing=(()=>{
+const N=22,P=(i,rx,ry,cy)=>{const a=Math.PI*(1.06-1.12*i/N)*.86+Math.PI*.07;return[300+rx*Math.cos(a),cy-ry*Math.sin(a)]};
+const f=p=>p.map(n=>n.toFixed(1)).join(' ');
+let cells='',lines='';
+for(let i=0;i<N;i++){
+  const a=P(i,285,175,205),b=P(i+1,285,175,205),c=P(i+1,262,112,205),d=P(i,262,112,205);
+  const mid=i>7&&i<14,col=mid?(i%2?'#fff':'#e6eef2'):i<8?(i%2?'#ff7a1a':'#ea6200'):(i%2?'#1f86ec':'#0b6bd0');
+  cells+=`<path fill="${col}" d="M${f(a)}L${f(b)}L${f(c)}Q${f([(c[0]+d[0])/2,(c[1]+d[1])/2-5])} ${f(d)}Z"/>`;
+}
+for(let i=0;i<=N;i+=2){const p=P(i,262,112,205);lines+=`<path d="M${f(p)}L${i<N/2?286:i>N/2?314:300} 372"/>`}
+return `<g stroke="#fff" stroke-opacity=".7" stroke-width="1.2" fill="none">${lines}</g>${cells}
+<path d="M286 372L291 398M314 372L309 398" stroke="#0e2350" stroke-width="4"/>
+<path d="M272 396Q268 436 298 440L346 436Q354 428 344 422L318 418L320 396Z" fill="#12303a"/>
+<path d="M322 424L372 430L378 420L386 424L382 440L322 440Z" fill="#2a5560"/>
+<path d="M284 392Q300 382 314 392L318 420L284 420Z" fill="#e85d00"/>
+<path d="M286 396L276 376L286 370M312 396L324 378L314 370" stroke="#e85d00" stroke-width="7" stroke-linecap="round" fill="none"/>
+<circle cx="301" cy="374" r="12" fill="#fff"/><path d="M302 372h11a12 12 0 0 1-3 9h-8z" fill="#0e2350"/>`;
+})();
+$('wing').innerHTML=wing;
+const hills=(a,c,d)=>`<path fill="${a}" d="M0 0H640V400H0Z"/><path fill="${c}" d="M0 270L120 170L190 220L310 110L430 230L520 170L640 260V400H0Z"/><path fill="#fff" d="M310 110L352 152L326 166L306 146L286 172L262 154Z"/><path fill="${d}" d="M0 310C120 260 240 280 340 330C440 370 540 320 640 300V400H0Z"/>`;
+const svg=x=>`<svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${x}</svg>`;
+const ART={
+  flight:()=>svg(hills('#62b7dc','#9db4c4','#2f6b52')+`<g transform="translate(170 0) scale(.5)">${wing}</g>`),
+  nature:()=>svg(`<path fill="#ffb59b" d="M0 0H640V400H0Z"/><circle cx="450" cy="150" r="54" fill="#fff1dc"/><path fill="#c77f94" d="M0 230L130 130L230 210L350 120L480 230L640 170V400H0Z"/><path fill="#76527c" d="M0 290C140 220 260 250 370 290C480 320 560 270 640 260V400H0Z"/><path fill="#2f3f60" d="M0 350C160 300 330 330 640 340V400H0Z"/>`),
+  gear:()=>svg(`<path fill="#62b7dc" d="M0 0H640V400H0Z"/><path fill="#2f6b52" d="M0 310H640V400H0Z"/><path fill="#12303a" d="M90 330V170Q90 90 180 90Q270 90 270 170V330Q180 350 90 330Z"/><path fill="#2a5560" d="M120 220H240V318Q180 330 120 318Z"/><path d="M140 92Q180 40 220 92" fill="none" stroke="#12303a" stroke-width="12"/><path fill="#e85d00" d="M340 300Q330 170 440 164Q556 170 556 288L556 304L340 304Z"/><path fill="#fff" d="M340 300Q338 250 356 220L470 236L476 304H340Z"/><path fill="#10292e" d="M362 236L456 248L460 288H352Z"/><path fill="#b04400" d="M500 178Q556 206 556 288V304H520Q526 230 500 178Z"/>`)};
+
+/* ---- top slideshow ---- */
+const wide=x=>`<svg viewBox="0 0 1600 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${x}</svg>`;
+const DRAWN=[$('slides').firstElementChild,...[
+  `<defs><linearGradient id="u1" x2="0" y2="1"><stop stop-color="#4d4a86"/><stop offset=".5" stop-color="#e2787a"/><stop offset="1" stop-color="#ffd3a1"/></linearGradient><linearGradient id="u2" x2="0" y2="1"><stop stop-color="#fff0e2"/><stop offset="1" stop-color="#d98f97"/></linearGradient></defs><path fill="url(#u1)" d="M0 0H1600V560H0Z"/><circle cx="1130" cy="268" r="62" fill="#fff0d2"/><path fill="#9d6488" d="M0 380L150 250L250 310L400 190L540 330L660 270L800 370L1000 290L1160 360L1330 230L1460 330L1600 260V560H0Z"/><path fill="#ffc9ad" d="M400 190L452 239L420 262L394 234L362 266L338 240ZM1330 230L1388 276L1352 292L1324 264L1294 288L1276 270Z"/><path fill="url(#u2)" d="M0 420q70-50 150-20q80-60 190-10q110-50 210 6q120-54 230 0q110-46 220 6q120-50 230-4q110-44 200 6q90-30 170 0V560H0Z"/><path fill="#523c68" d="M0 500C240 440 420 480 640 520C900 560 1200 470 1600 500V560H0Z"/><g transform="translate(600 6) scale(.6)">${wing}</g><g transform="translate(1290 90) scale(.24)">${wing}</g>`,
+  `<defs><linearGradient id="v1" x2="0" y2="1"><stop stop-color="#2f8fd3"/><stop offset="1" stop-color="#d9f0f6"/></linearGradient><linearGradient id="v2" x2="0" y2="1"><stop stop-color="#1c86a8"/><stop offset="1" stop-color="#58c5c4"/></linearGradient></defs><path fill="url(#v1)" d="M0 0H1600V330H0Z"/><g fill="#fff" opacity=".85"><path d="M180 130q36-44 86-20q40-42 98-8q56-8 62 36H190q-20-2-10-8ZM1010 80q30-34 72-16q36-32 78-4q46-4 50 30H1020q-16-2-10-10Z"/></g><path fill="url(#v2)" d="M0 318H1600V560H0Z"/><path fill="#fff" opacity=".3" d="M120 356h240v4H120ZM420 384h330v5H420ZM210 420h260v5H210Z"/><path fill="#f1dfb4" d="M760 560C820 480 960 430 1140 410C1260 398 1330 380 1380 350L1600 350V560Z"/><path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" d="M742 556C806 474 950 422 1134 402C1240 392 1306 374 1350 350"/><path fill="#d9c08a" d="M1180 420C1250 330 1300 220 1420 176L1600 150V500C1440 500 1280 480 1180 420Z"/><path fill="#b7955f" d="M1330 440C1360 340 1400 250 1470 196L1600 170V500C1500 500 1400 480 1330 440Z"/><path fill="#4f8a55" d="M1290 262C1330 206 1380 176 1450 158C1510 144 1560 138 1600 136V214C1500 206 1400 226 1290 262Z"/><g transform="translate(640 6) scale(.6)">${wing}</g>`
+].map(x=>{const d=document.createElement('div');d.className='slide';d.innerHTML=`<div class="z">${wide(x)}</div>`;return d})];
+/* Out-of-focus copy: the picture drawn very small and stretched, which costs far less than a live blur filter */
+const soften=async d=>{
+  if(d.querySelector('canvas'))return;
+  try{
+    let m=d.querySelector('img');
+    if(!m){const g=d.querySelector('svg').cloneNode(true);g.setAttribute('xmlns','http://www.w3.org/2000/svg');g.setAttribute('width',1600);g.setAttribute('height',560);m=new Image();m.src='data:image/svg+xml,'+encodeURIComponent(new XMLSerializer().serializeToString(g))}
+    await m.decode();
+    let c=m;const k=m.naturalWidth/m.naturalHeight;
+    for(const h of[180,60,30,60,120,240]){const n=document.createElement('canvas');n.height=h;n.width=Math.round(h*k);const x=n.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(c,0,0,n.width,h);c=n}
+    c.setAttribute('aria-hidden','true');d.firstElementChild.append(c);
+  }catch{}
+};
+let deck=DRAWN,now=0,play=true,timer=0,set='';
+const dots=()=>{
+  $('dots').hidden=deck.length<2;
+  $('dots').innerHTML=deck.map((_,i)=>`<button type="button" data-slide="${i}" aria-current="${i==now}" aria-label="${t('تصویر ','Image ')+num(i+1)}"><i></i></button>`).join('')+`<button type="button" data-slide="play" aria-label="${play?t('توقف نمایش','Pause slideshow'):t('ادامهٔ نمایش','Play slideshow')}"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="${play?'M6 4h4v16H6ZM14 4h4v16h-4Z':'M7 4l13 8l-13 8Z'}"/></svg></button>`;
+};
+const queue=()=>{clearTimeout(timer);if(play&&deck.length>1)timer=setTimeout(()=>document.hidden||document.querySelector('dialog[open]')?queue():step(),6500)};
+const go=i=>{
+  if(i!=now){for(const d of deck)d.classList.remove('was');deck[now].classList.replace('on','was');deck[i].classList.add('on');const old=deck[now];now=i;setTimeout(()=>old.classList.remove('was'),1700)}
+  const f=document.activeElement?.dataset?.slide;dots();if(f)document.querySelector(`[data-slide="${f}"]`)?.focus();queue();
+};
+/* The next image whose file has arrived; a broken one is passed over */
+const step=()=>{for(let k=1;k<deck.length;k++){const i=(now+k)%deck.length,m=deck[i].querySelector('img');if(!m||m.complete&&m.naturalWidth)return go(i)}queue()};
+const deal=d=>{deck=d;now=0;d.forEach((e,i)=>e.className='slide'+(i?'':' on'));$('slides').replaceChildren(...d);d.forEach(soften);dots();queue()};
+const tops=p=>p.slides||(p.cover?.id?[p.cover]:[]);
+const photosUp=p=>{
+  const list=tops(p),key=list.map(f=>f.id).join();if(key==set)return dots();set=key;
+  if(!list.length)return deal(DRAWN);
+  const made=list.map(f=>{const d=document.createElement('div');d.innerHTML='<div class="z"><img alt=""></div>';d.querySelector('img').src=src(f);return d});
+  const first=made[0].querySelector('img');first.onload=first.onerror=()=>{if(set==key)deal(made)};
+};
+$('dots').onclick=e=>{const x=e.target.closest('[data-slide]')?.dataset.slide;if(x=='play'){play=!play;go(now)}else if(x!=null)go(+x)};
+deal(DRAWN);
+
+/* ---- what can be stored ---- */
+const KINDS={story:{memory:['خاطره','Memory'],experience:['تجربه','Experience'],lesson:['آموخته','Lesson learned']},cat:{flight:['پرواز','Flying'],nature:['طبیعت','Nature'],gear:['تجهیزات','Equipment']},cert:{course:['دوره','Course'],licence:['مجوز','Licence'],certificate:['گواهینامه','Certificate']}};
+const kind=(g,k)=>{const x=KINDS[g][k];return x?t(...x):''};
+const IMG='image/jpeg,image/png,image/webp';
+const S={
+  profile:{n:['معرفی و عکس‌های بالای صفحه','Introduction and top photos'],f:[['name','bi','نام یا عنوان','Name or title'],['head','bi','معرفی یک‌خطی','One-line introduction'],['about','area','دربارهٔ من','About me'],['photo','file','عکس من','Photo of me',IMG],['slides','files','عکس‌های بالای صفحه','Top slideshow photos',IMG]]},
+  flights:{n:['پرواز','Flight'],f:[['date','date','تاریخ','Date',1],['place','bi','محل پرواز','Place',1],['mins','num','مدت پرواز (دقیقه)','Airtime (minutes)',1440],['alt','num','بیشترین ارتفاع (متر)','Highest altitude (m)',9000],['km','num','مسافت (کیلومتر)','Distance (km)',1000],['note','area','توضیحات','Notes']]},
+  videos:{n:['ویدیو','Video'],f:[['title','bi','عنوان','Title',1],['date','date','تاریخ','Date'],['link','url','لینک ویدیو (یوتیوب، آپارات و …)','Video link (YouTube, Aparat and so on)'],['file','file','یا فایل ویدیو','Or a video file','video/mp4,video/webm'],['note','area','توضیحات','Notes']]},
+  photos:{n:['عکس','Photo'],f:[['file','file','عکس','Photo',IMG,1],['cat','cat','دسته','Category'],['date','date','تاریخ','Date'],['title','bi','توضیح کوتاه','Caption']]},
+  stories:{n:['تجربه','Experience'],f:[['title','bi','عنوان','Title',1],['kind','story','نوع','Type'],['date','date','تاریخ','Date'],['text','area','متن','Text'],['file','file','عکس','Photo',IMG]]},
+  certs:{n:['دوره یا مدرک','Course or certificate'],f:[['title','bi','عنوان','Title',1],['org','bi','مدرسه یا سازمان','School or organisation'],['kind','cert','نوع','Type'],['date','date','تاریخ دریافت','Date awarded'],['until','date','تاریخ اعتبار','Valid until'],['note','area','توضیحات','Notes'],['file','file','تصویر یا PDF مدرک','Certificate image or PDF',IMG+',application/pdf']]}};
+const LISTS=Object.keys(S).slice(1);
+const SAMPLE={
+  flights:[{date:'2026-09-18',place_fa:'باباداغ، اولودنیز',place_en:'Babadağ, Ölüdeniz',mins:48,alt:2150,km:14,note_fa:'هوای آرام و فرود روی ساحل.',note_en:'Calm air and a landing on the beach.'},{date:'2026-07-04',place_fa:'انسی، فرانسه',place_en:'Annecy, France',mins:95,alt:2380,km:32,note_fa:'اولین پرواز مسافت دور دریاچه.',note_en:'First distance flight around the lake.'},{date:'2026-06-27',place_fa:'انسی، فرانسه',place_en:'Annecy, France',mins:35,alt:1640,km:8,note_fa:'پرواز عصرگاهی.',note_en:'Evening flight.'},{date:'2026-05-10',place_fa:'اینترلاکن، سوئیس',place_en:'Interlaken, Switzerland',mins:28,alt:1720,km:7,note_fa:'باد ملایم از دره.',note_en:'Light valley wind.'}],
+  videos:[{title_fa:'پرواز بر فراز دریاچه',title_en:'Over the lake',date:'2026-07-04',note_fa:'از برخاستن تا فرود.',note_en:'From launch to landing.'},{title_fa:'تمرین برخاستن',title_en:'Launch practice',date:'2026-05-02'},{title_fa:'فرود روی ساحل',title_en:'Beach landing',date:'2026-09-18'}],
+  photos:[{cat:'flight',title_fa:'در اوج',title_en:'At the top'},{cat:'nature',title_fa:'غروب از بالا',title_en:'Sunset from above'},{cat:'gear',title_fa:'کوله و کلاه',title_en:'Pack and helmet'},{cat:'flight',title_fa:'کنار یال کوه',title_en:'Along the ridge'}],
+  stories:[{kind:'memory',date:'2026-05-10',title_fa:'اولین پرواز بلند',title_en:'My first high flight',text_fa:'چند قدم دویدم و زمین آرام دور شد. بعد فقط صدای باد بود.',text_en:'I ran a few steps and the ground fell quietly away. After that there was only the wind.'},{kind:'lesson',date:'2026-06-14',title_fa:'روزی که پرواز نکردم',title_en:'The day I did not fly',text_fa:'باد تند شد و وسایل را جمع کردم. یاد گرفتم برگشتن هم بخشی از پرواز است.',text_en:'The wind picked up, so I packed away. I learned that turning back is part of flying too.'}],
+  certs:[{kind:'licence',date:'2026-06-20',title_fa:'گواهی خلبانی پاراگلایدر',title_en:'Paragliding pilot licence',org_fa:'نام مدرسهٔ پرواز',org_en:'Name of flying school'},{kind:'course',date:'2026-04-12',title_fa:'دورهٔ مقدماتی',title_en:'Beginner course',org_fa:'نام مدرسهٔ پرواز',org_en:'Name of flying school'}]};
+
+/* ---- state ---- */
+const local=!self.claude?.use;
+const D={profile:{}},ready={};LISTS.forEach(k=>D[k]=[]);
+let db=null,assets=null,fail='',cat='',cur=null,busy=false,shown=[],at=0;
+const editor=()=>!!(db&&assets);
+const rows=k=>D[k].length?D[k]:(local||editor()&&ready[k])?SAMPLE[k]:[];
+const none=k=>`<li class="soft">${esc(fail||(ready[k]?t('هنوز چیزی ثبت نشده است.','Nothing has been added yet.'):t('در حال بارگذاری…','Loading…')))}</li>`;
+const ed=(k,r)=>editor()&&r.id?`<button type="button" class="edit" data-edit="${k}" data-id="${esc(r.id)}">${t('ویرایش','Edit')}</button>`:'';
+const meta=(...a)=>`<p class="soft">${a.filter(Boolean).map(esc).join(t('، ',', '))}</p>`;
+const note=(r,k='note')=>b(r,k)?`<p class="text" dir="auto">${esc(b(r,k))}</p>`:'';
+const safe=u=>/^https:\/\//i.test(u||'')?esc(u):'';
+
+/* The introduction in the HTML is shown until one is saved on the page */
+const ABOUT={fa:$('about').dataset.fa,en:PG.aboutEn};
+const draw={
+  profile(){
+    const p=D.profile,h=b(p,'name')||t('روایت پروازهای من','My Life in the Air');
+    $('name').textContent=h;$('foot').textContent=h;
+    $('tagline').textContent=b(p,'head')||t('ویدیوها، عکس‌ها، تجربه‌ها و ثبت پروازهایم با پاراگلایدر.','Videos, photos, stories and a log of my paragliding flights.');
+    photosUp(p);
+    $('me').className='in me'+(p.photo?.id?'':' solo');
+    $('me').innerHTML=(p.photo?.id?`<img src="${src(p.photo)}" alt="${esc(h)}">`:'')+`<div><h2>${t('دربارهٔ من','About Me')}</h2><p class="text" dir="auto">${esc(b(p,'about')||ABOUT[L])}</p>${editor()?`<button type="button" class="go" style="margin-top:20px" data-edit="profile">${t('ویرایش معرفی و عکس‌های بالا','Edit Introduction and Top Photos')}</button>`:''}</div>`;
+  },
+  videos(){
+    $('L-videos').innerHTML=rows('videos').map(r=>{const u=safe(r.link),pic=ART.flight();
+      return `<li>${r.file?.id?`<video controls playsinline preload="metadata" src="${src(r.file)}"></video>`:u?`<a class="poster" href="${u}" target="_blank" rel="noopener" aria-label="${esc(t('تماشای ','Watch ')+b(r,'title'))}">${pic}</a>`:`<div class="poster">${pic}</div>`}<h3 dir="auto">${esc(b(r,'title'))}</h3>${meta(day(r.date))}${note(r)}${ed('videos',r)}</li>`}).join('')||none('videos');
+  },
+  photos(){
+    $('filter').innerHTML=[['',t('همه','All')],...Object.keys(KINDS.cat).map(k=>[k,kind('cat',k)])].map(([k,n])=>`<button type="button" data-cat="${k}" aria-pressed="${k==cat}">${n}</button>`).join('');
+    const all=rows('photos');shown=all.filter(r=>!cat||r.cat==cat);
+    $('L-photos').innerHTML=shown.map((r,i)=>{const n=b(r,'title')||kind('cat',r.cat);return `<li><button type="button" class="open" data-pic="${i}" aria-label="${esc(n)}">${r.file?.id?`<img loading="lazy" src="${src(r.file)}" alt="">`:(ART[r.cat]||ART.flight)()}<span dir="auto">${esc(n)}</span></button>${ed('photos',r)}</li>`}).join('')||(all.length?`<li class="soft">${t('در این دسته عکسی نیست.','No photos in this category.')}</li>`:none('photos'));
+  },
+  stories(){$('L-stories').innerHTML=rows('stories').map(r=>`<li>${r.file?.id?`<img loading="lazy" src="${src(r.file)}" alt="">`:''}${meta(kind('story',r.kind),day(r.date))}<h3 dir="auto">${esc(b(r,'title'))}</h3>${note(r,'text')}${ed('stories',r)}</li>`).join('')||none('stories')},
+  flights(){
+    const f=rows('flights');if(!f.length)return $('L-flights').innerHTML=`<ul>${none('flights')}</ul>`;
+    const sum=(a,k)=>a.reduce((s,r)=>s+(+r[k]||0),0),max=(a,k)=>Math.max(0,...a.map(r=>+r[k]||0)),P=new Map();
+    for(const r of f){const k=(r.place_en||r.place_fa||'').trim().toLowerCase();P.has(k)?P.get(k).push(r):P.set(k,[r])}
+    const top=max(f,'alt'),last=f.filter(r=>+r.alt).slice(0,12).reverse();
+    const cols=[t('تاریخ','Date'),t('محل','Place'),t('مدت','Airtime'),t('ارتفاع','Altitude'),t('مسافت','Distance'),t('توضیحات','Notes'),...(editor()&&D.flights.length?['']:[])];
+    $('L-flights').innerHTML=`<ul class="nums"><li><b>${num(f.length)}</b>${t('پرواز','flights')}</li><li><b>${num(sum(f,'mins')/60,{maximumFractionDigits:1})}</b>${t('ساعت در هوا','hours in the air')}</li><li><b>${num(top)}</b>${t('متر، بیشترین ارتفاع','m, highest altitude')}</li><li><b>${num(max(f,'km'))}</b>${t('کیلومتر، دورترین پرواز','km, longest flight')}</li></ul>
+${last.length?`<h3 class="sub">${t('ارتفاع پروازها','How High Each Flight Went')}</h3><ol class="chart" tabindex="0" aria-label="${t('ارتفاع پروازهای اخیر','Altitude of recent flights')}">${last.map(r=>{const y=(8+62*r.alt/top).toFixed(1);return `<li${+r.alt==top?' class="top"':''}><div><i style="height:${y}%"></i><svg viewBox="0 0 64 46" style="bottom:${y}%" aria-hidden="true"><path d="M3 22C8 2 56 2 61 22L54 19C46 11 18 11 10 19Z" fill="#e85d00"/><path d="M10 19l20 19M22 13l9 25M42 13l-9 25M54 19L34 38" stroke="#161616" stroke-width="1.4"/><circle cx="32" cy="39" r="5" fill="#0062dd"/></svg><b style="bottom:calc(${y}% + 44px)">${num(r.alt)+unit.m()}</b></div><span dir="auto">${esc(b(r,'place'))}</span></li>`}).join('')}</ol>`:''}
+<h3 class="sub">${t('محل‌ها','Places')}</h3><ul class="places">${[...P.values()].sort((a,c)=>c.length-a.length).map(a=>`<li><h3 dir="auto">${esc(b(a[0],'place'))}</h3><p>${[num(a.length)+t(' پرواز',a.length==1?' flight':' flights'),sum(a,'mins')&&air(sum(a,'mins')),max(a,'alt')&&t('تا ارتفاع ','up to ')+num(max(a,'alt'))+unit.m()].filter(Boolean).join(t('، ',', '))}</p></li>`).join('')}</ul>
+<h3 class="sub">${t('دفترچهٔ پرواز','Flight Log')}</h3><table class="stack"><thead><tr>${cols.map(c=>`<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${f.map(r=>`<tr>${[esc(day(r.date)),esc(b(r,'place')),has(r.mins)?air(r.mins):'',has(r.alt)?num(r.alt)+unit.m():'',has(r.km)?num(r.km)+unit.km():'',esc(b(r,'note')),...(cols.length>6?[ed('flights',r)]:[])].map((c,i)=>`<td data-l="${cols[i]}">${c?i==1||i==5?`<bdi>${c}</bdi>`:c:''}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  },
+  certs(){$('L-certs').innerHTML=rows('certs').map(r=>`<li><b>${r.date?esc(new Date(r.date+'T12:00').toLocaleDateString(L=='fa'?'fa-IR-u-ca-persian':'en-GB',{year:'numeric'})):'–'}</b><div><h3 dir="auto">${esc(b(r,'title'))}</h3>${meta(kind('cert',r.kind),b(r,'org'),r.until&&t('معتبر تا ','valid until ')+day(r.until))}${note(r)}</div><div class="row">${r.file?.id?`<a class="btn edit" href="${src(r.file)}" target="_blank" rel="noopener">${t('مشاهدهٔ مدرک','View Certificate')}</a>`:''}${ed('certs',r)}</div></li>`).join('')||none('certs')}
+};
+const marks=()=>{
+  for(const e of $$('.add'))e.hidden=!editor();
+  for(const e of $$('[data-s]')){const k=e.dataset.s;e.hidden=!(rows(k)===SAMPLE[k]);e.textContent=t('محتوای زیر نمونه است و با ثبت اولین مورد شما حذف می‌شود.','The content below is an example. It disappears when you add your first entry.')}
+};
+const all=()=>{for(const k in draw)draw[k]();marks()};
+
+/* ---- language ---- */
+const speak=()=>{L=PG.L;document.title=t('روایت پروازهای من','My Life in the Air');all()};
+PG.on=()=>{speak();snap()};
+
+/* ---- editing ---- */
+const TWO={fa:['فارسی','Persian'],en:['انگلیسی','English']};
+const field=([k,ty,fa,en,x,y],r)=>{
+  const n=t(fa,en),star=(ty=='file'?y:ty=='num'?0:x)?' *':'';
+  if(ty=='bi'||ty=='area')return ['fa','en'].map(l=>`<label>${n} (${t(...TWO[l])})${l=='fa'?star:''}${ty=='bi'?`<input id="f_${k}_${l}" dir="${l=='fa'?'rtl':'ltr'}" maxlength="160" ${k=='place'?'list="pl_'+l+'"':''} value="${esc(r[k+'_'+l])}">`:`<textarea id="f_${k}_${l}" dir="${l=='fa'?'rtl':'ltr'}" rows="4" maxlength="6000">${esc(r[k+'_'+l])}</textarea>`}</label>`).join('')+(k=='place'?['fa','en'].map(l=>`<datalist id="pl_${l}">${[...new Set(D.flights.map(q=>q['place_'+l]).filter(Boolean))].map(v=>`<option value="${esc(v)}">`).join('')}</datalist>`).join(''):'');
+  if(ty=='files')return `<div class="wide"><label>${n}<input type="file" id="f_${k}" accept="${x}" multiple><small>${t('چند عکس افقی انتخاب کنید؛ به نوبت نمایش داده می‌شوند. حداکثر ۸ عکس. اطلاعات مکانی پاک می‌شود.','Choose several landscape photos: they are shown in turn. Up to 8. Location data is removed.')}</small></label><div class="thumbs" id="thumbs"></div></div>`;
+  if(ty=='file')return `<label class="wide">${n}${star}<input type="file" id="f_${k}" accept="${x}" ${cur.kind=='photos'&&!cur.id?'multiple':''}><small>${r[k]?.id?t('فایل فعلی: ','Current file: ')+esc(r[k].name||'')+t('. فقط برای تعویض فایل تازه انتخاب کنید.','. Choose a file only to replace it.'):x.startsWith('video')?t('MP4 یا WebM، حداکثر ۳۲ مگابایت. برای ویدیوی بزرگ‌تر لینک بگذارید.','MP4 or WebM, up to 32 MB. Use a link for longer videos.'):cur.kind=='certs'?t('هر کسی که صفحه را ببیند این مدرک را هم می‌بیند. شماره ملی، نشانی و تاریخ تولد را بپوشانید.','Anyone who can see this page can see the certificate. Cover ID numbers, your address and date of birth.'):t('JPEG، PNG یا WebP. اطلاعات مکانی عکس پاک می‌شود.','JPEG, PNG or WebP. Location data is removed from photos.')}</small></label>`;
+  if(KINDS[ty])return `<label>${n}<select id="f_${k}">${Object.keys(KINDS[ty]).map(o=>`<option value="${o}" ${r[k]==o?'selected':''}>${kind(ty,o)}</option>`).join('')}</select></label>`;
+  const a={date:'type="date"',num:`type="number" min="0" max="${x}" step="any" inputmode="decimal"`,url:'type="url" dir="ltr" placeholder="https://"'}[ty];
+  return `<label ${ty=='url'?'class="wide"':''}>${n}${star}<input id="f_${k}" ${a} value="${esc(r[k])}"></label>`;
+};
+const thumbs=()=>{if($('thumbs'))$('thumbs').innerHTML=cur.keep.map((f,i)=>`<div><img src="${src(f)}" alt="${esc(f.name)}"><button type="button" data-off="${i}" aria-label="${esc(t('برداشتن ','Remove ')+(f.name||''))}">${t('برداشتن','Remove')}</button></div>`).join('')};
+const inputs=()=>$$('#fields :is(input:not([type=file]),select,textarea)');
+const say=(x,bad)=>{$('msg').textContent=x;$('msg').className=bad?'err':''};
+const open=(k,id,vals)=>{
+  const r=k=='profile'?D.profile:D[k].find(q=>q.id==id)||{};cur={kind:k,id:id||'',old:r,keep:k=='profile'?[...tops(r)]:[]};
+  $('dh').textContent=(k=='profile'?t('ویرایش ','Edit: '):id?t('ویرایش ','Edit: '):t('افزودن ','Add: '))+t(...S[k].n);
+  $('fields').innerHTML=S[k].f.map(f=>field(f,r)).join('');thumbs();
+  if(vals)for(const e of inputs())if(vals[e.id]!=null)e.value=vals[e.id];
+  $('del').hidden=!id;$('del').textContent=t('حذف','Delete');$('del').dataset.on='';say(t('پر کردن یکی از دو زبان کافی است؛ همان در هر دو نسخه نشان داده می‌شود.','One language is enough: it is then shown in both versions.'));
+  $('dlg').showModal();snap();
+};
+const shut=()=>{$('dlg').close()};
+$('dlg').addEventListener('close',()=>{cur=null;snap()});
+$('dlg').addEventListener('cancel',e=>{if(busy)e.preventDefault()});
+$('close').onclick=()=>busy||shut();
+const hot=self.claude?.hot;
+function snap(){hot?.snapshot(()=>({L,cur:cur&&{kind:cur.kind,id:cur.id,v:Object.fromEntries(inputs().map(e=>[e.id,e.value]))}}))}
+let back=null;
+const restore=()=>{if(!back||!editor()||!ready[back.kind])return;const x=back;back=null;if(!x.id||x.kind=='profile'||D[x.kind].some(r=>r.id==x.id))open(x.kind,x.id,x.v)};
+$('fields').addEventListener('click',e=>{const i=e.target.dataset.off;if(i&&!busy){cur.keep.splice(+i,1);thumbs()}});
+$('fields').addEventListener('input',e=>{
+  const m=/^f_place_(fa|en)$/.exec(e.target.id);
+  if(m){const o=m[1]=='fa'?'en':'fa',r=D.flights.find(q=>q['place_'+m[1]]==e.target.value&&q['place_'+o]);if(r&&!$('f_place_'+o).value)$('f_place_'+o).value=r['place_'+o]}
+  snap();
+});
+/* Photos are redrawn: smaller files and no GPS position */
+const shrink=async f=>{
+  if(!f.type.startsWith('image/'))return f;
+  const m=await createImageBitmap(f),k=Math.min(1,2400/Math.max(m.width,m.height)),c=Object.assign(document.createElement('canvas'),{width:Math.round(m.width*k),height:Math.round(m.height*k)});
+  c.getContext('2d').drawImage(m,0,0,c.width,c.height);m.close();
+  const o=await new Promise(r=>c.toBlob(r,f.type=='image/jpeg'?'image/jpeg':'image/webp',.86));if(!o)throw Error(t('این عکس خوانده نشد.','This photo could not be read.'));return o;
+};
+const up=async f=>{const o=await shrink(f),r=await assets.upload(o);return{id:r.id,type:r.contentType||o.type,name:f.name}};
+const drop=f=>{if(f?.id)assets?.delete(f.id).catch(()=>{})};
+const why=e=>({too_large:t('حجم فایل بیش از ۳۲ مگابایت است.','The file is over 32 MB.'),quota_exceeded:t('فضای ذخیره‌سازی پر شده است.','The storage is full.'),quota_or_state:t('فضای ذخیره‌سازی پر شده است.','The storage is full.'),rate_limited:t('کمی صبر کنید و دوباره ذخیره کنید.','Wait a moment and save again.')})[e?.code]||e?.message||t('دوباره تلاش کنید.','Please try again.');
+const lock=x=>{busy=x;for(const e of $$('#form button'))e.disabled=x};
+$('form').onsubmit=async e=>{
+  e.preventDefault();if(busy||!cur)return;
+  const{kind:k,id,old}=cur,v={},picks=[];
+  for(const[f,ty,fa,en,x,y]of S[k].f){
+    const n=t(fa,en),need=()=>say(t(`«${n}» را وارد کنید.`,`Fill in “${n}”.`),true);
+    if(ty=='bi'||ty=='area'){for(const l of['fa','en'])v[f+'_'+l]=$(`f_${f}_${l}`).value.trim();if(x&&!v[f+'_fa']&&!v[f+'_en'])return need()}
+    else if(ty=='files'){const fs=[...$('f_'+f).files];for(const q of fs)if(!x.split(',').includes(q.type))return say(q.name+': '+t('این نوع فایل پشتیبانی نمی‌شود.','this file type can’t be used.'),true);if(fs.length+cur.keep.length>8)return say(t('حداکثر ۸ عکس. چند عکس را بردارید.','Up to 8 photos. Remove some first.'),true);v[f]=[...cur.keep];if(fs.length)picks.push([f,fs,1])}
+    else if(ty=='file'){const fs=[...$('f_'+f).files];if(y&&!fs.length&&!old[f]?.id)return need();
+      for(const q of fs){if(!x.split(',').includes(q.type))return say(q.name+': '+t('این نوع فایل پشتیبانی نمی‌شود.','this file type can’t be used.'),true);if(!q.type.startsWith('image/')&&q.size>32*1048576)return say(why({code:'too_large'}),true)}
+      v[f]=old[f]||null;if(fs.length)picks.push([f,fs])}
+    else{const i=$('f_'+f),s=i.value.trim();if(!i.validity.valid||ty=='url'&&s&&!safe(s))return say(t(`مقدار «${n}» درست نیست.`,`“${n}” is not valid.`)+(ty=='url'?' https://':''),true);if(ty=='date'&&x&&!s)return need();v[f]=ty=='num'&&s!==''?+s:s}
+  }
+  lock(true);const fresh=[];
+  const put=async(f,q)=>{const o=await up(q);fresh.push(o);return o};
+  try{
+    if(k=='photos'&&!id){
+      const fs=picks[0][1];
+      for(const[i,q]of fs.entries()){say(t(`در حال آپلود ${num(i+1)} از ${num(fs.length)}`,`Uploading ${i+1} of ${fs.length}`));await db.collection(k).add({...v,file:await put('file',q),created:Date.now()});fresh.length=0}
+    }else{
+      say(t('در حال ذخیره…','Saving…'));
+      for(const[f,fs,many]of picks)if(many)for(const q of fs)v[f].push(await put(f,q));else v[f]=await put(f,fs[0]);
+      if(k=='profile')await db.doc('profile/main').set(v);else if(id)await db.doc(k+'/'+id).update(v);else await db.collection(k).add({...v,created:Date.now()});
+      for(const[f,,many]of picks)if(!many)drop(old[f]);
+      if(k=='profile')for(const f of tops(old))if(!v.slides.some(q=>q.id==f.id))drop(f);
+    }
+    lock(false);shut();
+  }catch(x){fresh.forEach(drop);lock(false);say(t('ذخیره نشد. ','Not saved. ')+why(x),true)}
+};
+$('del').onclick=async()=>{
+  const d=$('del');if(busy)return;if(!d.dataset.on){d.dataset.on=1;d.textContent=t('برای همیشه حذف شود؟','Delete for good?');return}
+  const{kind:k,id,old}=cur;lock(true);
+  try{await db.doc(k+'/'+id).delete();drop(old.file);lock(false);shut()}catch(x){lock(false);say(t('حذف نشد. ','Not deleted. ')+why(x),true)}
+};
+
+/* ---- photo viewer and clicks ---- */
+const view=i=>{at=(i+shown.length)%shown.length;const r=shown[at];$('pic').innerHTML=r.file?.id?`<img src="${src(r.file)}" alt="${esc(b(r,'title'))}">`:(ART[r.cat]||ART.flight)();$('cap').textContent=[b(r,'title'),kind('cat',r.cat),day(r.date)].filter(Boolean).join(t('، ',', '))};
+$('prev').onclick=()=>view(at-1);$('next').onclick=()=>view(at+1);$('shut').onclick=()=>$('box').close();
+$('box').onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d)view(at+d*(L=='fa'?-1:1))};
+document.addEventListener('click',e=>{
+  const x=e.target.closest('[data-add],[data-edit],[data-cat],[data-pic]')?.dataset;if(!x)return;
+  if(x.add)open(x.add);else if(x.edit)open(x.edit,x.id);else if(x.pic){view(+x.pic);$('box').showModal()}else if(x.cat!=null){cat=x.cat;draw.photos();document.querySelector(`[data-cat="${cat}"]`).focus()}
+});
+
+speak();
+hot?.ready?.(d=>{if(d?.L&&d.L!=L)PG.set(d.L);back=d?.cur||null;restore()});
+if(!local)(async()=>{
+  self.claude.use('assets').then(a=>{assets=a;all();restore()}).catch(()=>{});
+  db=await self.claude.use('db').catch(()=>null);
+  const bad=()=>{fail=t('اطلاعات بارگذاری نشد. صفحه را دوباره باز کنید.','The content could not be loaded. Open the page again.');all()};
+  if(!db){fail=t('برای دیدن محتوا وارد claude.ai شوید.','Sign in to claude.ai to see the content.');all()}
+  else{
+    const late=setTimeout(bad,10000);
+    const got=(k,s)=>{if(!s.metadata.fromCache){ready[k]=true;clearTimeout(late);fail=''}draw[k]();marks();restore()};
+    db.doc('profile/main').onSnapshot(s=>{D.profile=s.data()||{};got('profile',s)},bad);
+    for(const k of LISTS)db.collection(k).onSnapshot(s=>{D[k]=s.docs.map(d=>({...d.data(),id:d.id})).sort((a,c)=>(c.date||'').localeCompare(a.date||'')||(c.created||0)-(a.created||0));got(k,s)},bad);
+    all();
+  }
+})();
+</script>
+</body>
+</html>
